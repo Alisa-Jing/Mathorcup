@@ -1,0 +1,40 @@
+﻿original_name,standard_name,field_type,description,is_key_field
+样本ID,sample_id,identifier,Sample identifier retained for row tracking.,no
+体质标签,constitution_type,categorical,Main constitution label used in downstream modeling.,no
+平和质,pinghe_score,numeric,Retained from the source data for downstream modeling.,no
+气虚质,qixu_score,numeric,Retained from the source data for downstream modeling.,no
+阳虚质,yangxu_score,numeric,Retained from the source data for downstream modeling.,no
+阴虚质,yinxu_score,numeric,Retained from the source data for downstream modeling.,no
+痰湿质,tanshi_score_source,numeric,Retained from the source data for downstream modeling.,no
+湿热质,shire_score,numeric,Retained from the source data for downstream modeling.,no
+血瘀质,xueyu_score,numeric,Retained from the source data for downstream modeling.,no
+气郁质,qiyu_score,numeric,Retained from the source data for downstream modeling.,no
+特禀质,tebing_score,numeric,Retained from the source data for downstream modeling.,no
+ADL用厕,adl_toilet,numeric,Retained from the source data for downstream modeling.,no
+ADL吃饭,adl_eating,numeric,Retained from the source data for downstream modeling.,no
+ADL步行,adl_walking,numeric,Retained from the source data for downstream modeling.,no
+ADL穿衣,adl_dressing,numeric,Retained from the source data for downstream modeling.,no
+ADL洗澡,adl_bathing,numeric,Retained from the source data for downstream modeling.,no
+ADL总分,adl,numeric,ADL total score from the source table.,yes
+IADL购物,iadl_shopping,numeric,Retained from the source data for downstream modeling.,no
+IADL做饭,iadl_cooking,numeric,Retained from the source data for downstream modeling.,no
+IADL理财,iadl_finance,numeric,Retained from the source data for downstream modeling.,no
+IADL交通,iadl_transport,numeric,Retained from the source data for downstream modeling.,no
+IADL服药,iadl_medication,numeric,Retained from the source data for downstream modeling.,no
+IADL总分,iadl,numeric,IADL total score from the source table.,yes
+活动量表总分（ADL总分+IADL总分）,activity_score_raw,numeric,Original activity score column for consistency checks only.,no
+HDL-C（高密度脂蛋白）,hdl,numeric,High-density lipoprotein cholesterol.,yes
+LDL-C（低密度脂蛋白）,ldl,numeric,Low-density lipoprotein cholesterol.,yes
+TG（甘油三酯）,tg,numeric,Triglycerides.,yes
+TC（总胆固醇）,tc,numeric,Total cholesterol.,yes
+空腹血糖,glucose,numeric,Fasting blood glucose.,yes
+血尿酸,uric_acid,numeric,Blood uric acid.,yes
+BMI,bmi,numeric,Body mass index.,yes
+高血脂症二分类标签,hyperlipidemia,categorical,Binary hyperlipidemia label.,no
+血脂异常分型标签（确诊病例）,dyslipidemia_type,categorical,Subtype label for diagnosed lipid abnormality cases.,no
+年龄组,age_group,categorical,Age group code in the original dataset.,no
+性别,gender,categorical,Gender code in the original dataset.,no
+吸烟史,smoking,categorical,Smoking history label.,no
+饮酒史,drinking,categorical,Drinking history label.,no
+tanshi_score,tanshi_score,numeric,Phlegm-dampness score used as a core feature in later questions.,yes
+activity_score,activity_score,numeric,Rebuilt activity score equal to adl + iadl.,yes

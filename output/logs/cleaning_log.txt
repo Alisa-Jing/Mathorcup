@@ -1,0 +1,8 @@
+Data cleaning log
+Input file: clean\附件1：样例数据.xlsx
+Rows: 1000
+Columns: 39
+Missing columns handled: 0
+Outlier columns processed: 11
+Outlier values clipped: 45
+Activity score raw mismatch count: 0
